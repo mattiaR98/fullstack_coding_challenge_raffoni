@@ -1,0 +1,30 @@
+/* Imposta il body dell'app centrato */
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+.container {
+  text-align: center;
+}
+
+.cars {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.car-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 200px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
